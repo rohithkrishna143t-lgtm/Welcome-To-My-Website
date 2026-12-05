@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">MyPortfolio.</h2>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome">
+                HELLO, WELCOME TO MY WEBSITE
+            </p>
+
+            <h1>
+                Hi, I'm <span>Tamarana Rohith Krishna</span>
+            </h1>
+
+            <!-- Animated Typing Effect -->
+            <h2>
+                I'm a
+                <span id="typing-text"></span><span class="typing-cursor">|</span>
+            </h2>
+
+            <p>
+                I am passionate about programming,
+                technology, web development and learning
+                new things.
+            </p>
+
+            <a href="#projects" class="btn">
+                View My Projects
+            </a>
+
+            <a href="#contact" class="btn secondary">
+                Contact Me
+            </a>
+
+        </div>
+
+
+        <!-- Actual Profile Photo -->
+        <div class="hero-image">
+
+            <img
+                src="images/portfile.jpg"
+                alt="Tamarana Rohith Krishna"
+                class="profile-photo"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="section" id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p class="about-text">
+            Hello! I am an engineering student interested
+            in computer science, programming and technology.
+
+            I enjoy learning new programming languages,
+            building websites and developing creative projects.
+
+            My goal is to become a skilled software developer.
+        </p>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Website Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Website Design</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Website Functionality</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C</h3>
+                <p>Programming Basics</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A website that introduces me and displays
+                    my skills and achievements.
+                </p>
+
+                <span>HTML | CSS | JavaScript</span>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>Calculator</h3>
+
+                <p>
+                    A simple calculator that performs
+                    basic mathematical operations.
+                </p>
+
+                <span>HTML | CSS | JavaScript</span>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>Student Project</h3>
+
+                <p>
+                    A place to showcase my college and
+                    programming projects.
+                </p>
+
+                <span>Python | Programming</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>Have a project idea? Let's connect!</p>
+
+        <!-- Formspree Contact Form -->
+        <form
+            id="contactForm"
+            action="https://formspree.io/f/maejywle"
+            method="POST"
+        >
+
+            <input
+                type="text"
+                name="name"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Your email"
+                required
+            >
+
+            <textarea
+                name="message"
+                id="message"
+                placeholder="Message"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="formStatus"></p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © <span id="year"></span>
+            My Portfolio. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+ html check if it correct
