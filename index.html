@@ -3,9 +3,10 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-    <title>My Personal Portfolio</title>
+    <title>Tamarana Rohith Krishna | Portfolio</title>
 
     <!-- Connect CSS -->
     <link rel="stylesheet" href="style.css">
@@ -19,7 +20,12 @@
 
             <h2 class="logo">MyPortfolio.</h2>
 
-            <button class="menu-btn" id="menuBtn"
+            <button
+                type="button"
+                class="menu-btn"
+                id="menuBtn"
+                aria-label="Toggle navigation"
+                aria-controls="navLinks"
                 aria-expanded="false">
                 ☰
             </button>
@@ -51,7 +57,6 @@
 
             <!-- Animated Typing Effect -->
             <h2>
-                I'm a
                 <span id="typing-text"></span><span class="typing-cursor">|</span>
             </h2>
 
@@ -61,18 +66,28 @@
                 new things.
             </p>
 
+            <!-- Projects Button -->
             <a href="#projects" class="btn">
                 View My Projects
             </a>
 
+            <!-- Contact Button -->
             <a href="#contact" class="btn secondary">
                 Contact Me
+            </a>
+
+            <!-- GitHub Profile Button -->
+            <a href="https://github.com/rohithkrishna143t-lgtm"
+                class="btn secondary"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub
             </a>
 
         </div>
 
 
-        <!-- Actual Profile Photo -->
+        <!-- Profile Photo -->
         <div class="hero-image">
 
             <img
@@ -92,13 +107,16 @@
         <h2 class="section-title">About Me</h2>
 
         <p class="about-text">
-            Hello! I am an engineering student interested
-            in computer science, programming and technology.
+
+            Hello! I am an Electronics and Communication
+            Engineering student interested in computer science,
+            programming and technology.
 
             I enjoy learning new programming languages,
             building websites and developing creative projects.
 
             My goal is to become a skilled software developer.
+
         </p>
 
     </section>
@@ -148,19 +166,38 @@
 
         <div class="projects-container">
 
+            <!-- Project 1 -->
             <div class="project-card">
 
                 <h3>Personal Portfolio</h3>
 
                 <p>
-                    A website that introduces me and displays
-                    my skills and achievements.
+                    A responsive website that introduces me
+                    and displays my skills and achievements.
                 </p>
 
-                <span>HTML | CSS | JavaScript</span>
+                <p>HTML | CSS | JavaScript</p>
+
+                <a
+                    href="https://rohithkrishna143t-lgtm.github.io/Welcome-To-My-Website/"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Live Website
+                </a>
+
+                <a
+                    href="https://github.com/rohithkrishna143t-lgtm/Welcome-To-My-Website"
+                    class="btn secondary"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Source Code
+                </a>
 
             </div>
 
+
+            <!-- Project 2 -->
             <div class="project-card">
 
                 <h3>Calculator</h3>
@@ -174,6 +211,8 @@
 
             </div>
 
+
+            <!-- Project 3 -->
             <div class="project-card">
 
                 <h3>Student Project</h3>
@@ -199,10 +238,19 @@
 
         <p>Have a project idea? Let's connect!</p>
 
+        <!-- GitHub Contact Link -->
+        <a href="https://github.com/rohithkrishna143t-lgtm"
+            class="btn secondary"
+            target="_blank"
+            rel="noopener noreferrer">
+            Visit My GitHub Profile
+        </a>
+
+
         <!-- Formspree Contact Form -->
         <form
             id="contactForm"
-            action="https://formspree.io/f/maejywle"
+            action="https://formspree.io/f/YOUR_FORM_ID"
             method="POST"
         >
 
@@ -211,6 +259,7 @@
                 name="name"
                 id="name"
                 placeholder="Your Name"
+                aria-label="Your Name"
                 required
             >
 
@@ -218,14 +267,16 @@
                 type="email"
                 name="email"
                 id="email"
-                placeholder="Your email"
+                placeholder="Your Email"
+                aria-label="Your Email"
                 required
             >
 
             <textarea
                 name="message"
                 id="message"
-                placeholder="Message"
+                placeholder="Your Message"
+                aria-label="Your Message"
                 required
             ></textarea>
 
@@ -241,19 +292,27 @@
 
 
     <!-- Footer -->
-    <footer>
+<footer class="site-footer">
+  <p>
+    &copy; <span id="year"></span>
+    Tamarana Rohith Krishna.
+    All Rights Reserved.
+  </p>
 
-        <p>
-            © <span id="year"></span>
-            My Portfolio. All Rights Reserved.
-        </p>
+  <p>Designed using HTML, CSS and JavaScript.</p>
 
-    </footer>
-
+  <p class="footer-links">
+    <a 
+      href="https://github.com" 
+      target="_blank" 
+      rel="noopener noreferrer">
+      GitHub Profile
+    </a>
+  </p>
+</footer>
 
     <!-- Connect JavaScript -->
     <script src="script.js"></script>
 
 </body>
 </html>
- html check if it correct
