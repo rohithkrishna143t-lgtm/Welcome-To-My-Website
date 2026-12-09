@@ -3,12 +3,15 @@
 
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
     <title>Tamarana Rohith Krishna | Portfolio</title>
 
-    <!-- Connect CSS -->
+    <meta name="description"
+        content="Tamarana Rohith Krishna - Personal Portfolio, Programming, Computer Vision and Software Development Projects.">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -57,26 +60,24 @@
 
             <!-- Animated Typing Effect -->
             <h2>
-                <span id="typing-text"></span><span class="typing-cursor">|</span>
+                <span id="typing-text"></span>
+                <span class="typing-cursor">|</span>
             </h2>
 
             <p>
                 I am passionate about programming,
-                technology, web development and learning
-                new things.
+                technology, computer vision, web development
+                and building practical software projects.
             </p>
 
-            <!-- Projects Button -->
             <a href="#projects" class="btn">
                 View My Projects
             </a>
 
-            <!-- Contact Button -->
             <a href="#contact" class="btn secondary">
                 Contact Me
             </a>
 
-            <!-- GitHub Profile Button -->
             <a href="https://github.com/rohithkrishna143t-lgtm"
                 class="btn secondary"
                 target="_blank"
@@ -112,10 +113,17 @@
             Engineering student interested in computer science,
             programming and technology.
 
-            I enjoy learning new programming languages,
-            building websites and developing creative projects.
+            I enjoy learning programming languages,
+            developing websites and building practical
+            computer vision and machine learning projects.
 
-            My goal is to become a skilled software developer.
+            My recent project, CityWatch AI, is a cloud-deployed
+            smart event analytics prototype featuring motion
+            detection, data visualization, database management
+            and machine learning.
+
+            My goal is to become a skilled software developer
+            and build useful technology solutions.
 
         </p>
 
@@ -146,12 +154,37 @@
 
             <div class="skill-card">
                 <h3>Python</h3>
-                <p>Programming</p>
+                <p>Programming and Application Development</p>
             </div>
 
             <div class="skill-card">
                 <h3>C</h3>
                 <p>Programming Basics</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>OpenCV</h3>
+                <p>Computer Vision and Motion Detection</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Machine Learning</h3>
+                <p>Basic Classification and Data Analysis</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Streamlit</h3>
+                <p>Interactive Python Web Applications</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>SQLite</h3>
+                <p>Database Management</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Git &amp; GitHub</h3>
+                <p>Version Control and Deployment</p>
             </div>
 
         </div>
@@ -166,17 +199,78 @@
 
         <div class="projects-container">
 
-            <!-- Project 1 -->
+
+            <!-- Project 1: CityWatch AI -->
+            <div class="project-card">
+
+                <h3>🏙️ CityWatch AI</h3>
+
+                <p>
+                    <strong>Featured Project | Cloud Deployed</strong>
+                </p>
+
+                <p>
+                    CityWatch AI is a smart CCTV event analytics
+                    prototype designed to analyze motion events
+                    from demonstration videos and visualize
+                    event statistics through an interactive
+                    dashboard.
+                </p>
+
+                <p>
+                    Features include motion detection, event
+                    analysis, camera-wise statistics, event
+                    review, machine learning classification,
+                    SQLite storage and downloadable reports.
+                </p>
+
+                <p>
+                    Uses fictional camera records and sample
+                    video data for educational demonstration.
+                </p>
+
+                <p>
+                    <strong>Technologies Used:</strong>
+                </p>
+
+                <p>
+                    Python | OpenCV | Streamlit |
+                    Scikit-learn | Pandas | SQLite
+                </p>
+
+                <a
+                    href="https://citywatch-ai.streamlit.app/"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Live Demo
+                </a>
+
+                <a
+                    href="https://github.com/rohithkrishna143t-lgtm/CityWatch-AI"
+                    class="btn secondary"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Source Code
+                </a>
+
+            </div>
+
+
+            <!-- Project 2: Personal Portfolio -->
             <div class="project-card">
 
                 <h3>Personal Portfolio</h3>
 
                 <p>
-                    A responsive website that introduces me
-                    and displays my skills and achievements.
+                    A responsive personal portfolio website
+                    that introduces me and showcases my
+                    technical skills, projects and achievements.
                 </p>
 
-                <p>HTML | CSS | JavaScript</p>
+                <p>
+                    HTML | CSS | JavaScript
+                </p>
 
                 <a
                     href="https://rohithkrishna143t-lgtm.github.io/Welcome-To-My-Website/"
@@ -197,32 +291,21 @@
             </div>
 
 
-            <!-- Project 2 -->
+            <!-- Project 3: Calculator -->
             <div class="project-card">
 
                 <h3>Calculator</h3>
 
                 <p>
                     A simple calculator that performs
-                    basic mathematical operations.
+                    basic mathematical operations including
+                    addition, subtraction, multiplication
+                    and division.
                 </p>
-
-                <span>HTML | CSS | JavaScript</span>
-
-            </div>
-
-
-            <!-- Project 3 -->
-            <div class="project-card">
-
-                <h3>Student Project</h3>
 
                 <p>
-                    A place to showcase my college and
-                    programming projects.
+                    HTML | CSS | JavaScript
                 </p>
-
-                <span>Python | Programming</span>
 
             </div>
 
@@ -238,8 +321,8 @@
 
         <p>Have a project idea? Let's connect!</p>
 
-        <!-- GitHub Contact Link -->
-        <a href="https://github.com/rohithkrishna143t-lgtm"
+        <a
+            href="https://github.com/rohithkrishna143t-lgtm"
             class="btn secondary"
             target="_blank"
             rel="noopener noreferrer">
@@ -286,30 +369,46 @@
 
         </form>
 
-        <p id="formStatus"></p>
+        <p id="formStatus" aria-live="polite"></p>
 
     </section>
 
 
     <!-- Footer -->
-<footer class="site-footer">
-  <p>
-    &copy; <span id="year"></span>
-    Tamarana Rohith Krishna.
-    All Rights Reserved.
-  </p>
+    <footer class="site-footer">
 
-  <p>Designed using HTML, CSS and JavaScript.</p>
+        <p>
+            &copy; <span id="year"></span>
+            Tamarana Rohith Krishna.
+            All Rights Reserved.
+        </p>
 
-  <p class="footer-links">
-    <a 
-      href="https://github.com" 
-      target="_blank" 
-      rel="noopener noreferrer">
-      GitHub Profile
-    </a>
-  </p>
-</footer>
+        <p>
+            Designed using HTML, CSS and JavaScript.
+        </p>
+
+        <p class="footer-links">
+
+            <a
+                href="https://github.com/rohithkrishna143t-lgtm"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub Profile
+            </a>
+
+            |
+
+            <a
+                href="https://citywatch-ai.streamlit.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+                CityWatch AI
+            </a>
+
+        </p>
+
+    </footer>
+
 
     <!-- Connect JavaScript -->
     <script src="script.js"></script>
